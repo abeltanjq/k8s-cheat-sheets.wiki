@@ -11,3 +11,4 @@
   * `<pod name>` can be retrieved from `get pods` command.
 ### Run bash / "ssh" into the pod
 * `kubectl -n <namespace> exec -it <pod name> -- /bin/bash`
+  * See [Get a Shell to a Running Container](https://kubernetes.io/docs/tasks/debug-application-cluster/get-shell-running-container/)
