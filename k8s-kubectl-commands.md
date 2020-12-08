@@ -5,6 +5,6 @@
 
 # Pods
 List all pods:
-* `kubectl -n <namespace> get pods`
+* `kubectl -n <namespace> get pods`. 
 Get info on pods:
 * `kubectl -n <namespace> describe pod <pod name>`. `<pod name>` can be retrieved from `get pods` command.
