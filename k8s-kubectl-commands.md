@@ -28,8 +28,8 @@ The correct description is [Get a Shell to a Running Container](https://kubernet
 # Secrets
 ### Value of a secret
 * `kubectl -n <namespace> get secret <secret name> -o jsonpath="{.data.<One of the KEYs in secret>}" | base64 --decode`
-### Edit secret - via vi editor mode
-* `kubectl -n <namespace> edit secret <secret name>
+### Edit secrets
+* `kubectl -n <namespace> edit secret <secret name>`
   * edit the secret like in vim
 ## Migrating secrets between clusters / namespaces
 ### Export secrets
