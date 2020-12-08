@@ -33,9 +33,9 @@ The correct description is [Get a Shell to a Running Container](https://kubernet
   * edit the secret like in vim
 ## Migrating secrets between clusters / namespaces
 ### Export secrets
-* `kubectl -n <namespace> get secret <secret name> -o yaml > <secret file name>.yaml
+* `kubectl -n <namespace> get secret <secret name> -o yaml > <secret file name>.yaml`
 ### Import / apply secrets
-* `kubectl -n <namespace> apply -f <secret file name>.yaml
+* `kubectl -n <namespace> apply -f <secret file name>.yaml`
 
 # Contexts
 Switching of context is required when you have different clusters in different regions.
@@ -57,7 +57,7 @@ Switching of context is required when you have different clusters in different r
 ### Editing a deployment
 * `kubectl -n <namespace> edit deployement <deployment name>`
 ### Delete / Destroy
-* `kubectl -n <namespace> delete -f <file name>.yaml
+* `kubectl -n <namespace> delete -f <file name>.yaml`
 ### there are more variations of this in the [main cheat sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/).
 
 # Troubleshooting k8s cluster
