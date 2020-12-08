@@ -15,5 +15,11 @@ The correct description is [Get a Shell to a Running Container](https://kubernet
 * `kubectl -n <namespace> exec -it <pod name> -- /bin/bash`
   * **Note:** The double dash (--) separates the arguments you want to pass to the command from the kubectl arguments.
 ### Delete Multiple Pods:
-* `kubectl -n <namespace> delete pod1 pod2 pod 3`
+* `kubectl -n <namespace> delete pod1 pod2 pod3`
   * use spaces between pod names to list individual instance of a pod
+### See Logs of a pod
+* `kubectl -n <namespace> logs <pod name>
+
+# Secrets
+### Value of a secret
+* `kubectl -n <namespace> get secret <secret name> -o jsonpath="{.data.<One of the KEYs in secret>}" | base64 --decode` 
