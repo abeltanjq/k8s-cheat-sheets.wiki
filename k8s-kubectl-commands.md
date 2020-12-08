@@ -4,7 +4,7 @@
   * use **commas** to list k8s **objects (list of instances)**.
 
 # Pods
-List all pods:
+## List all pods:
 * `kubectl -n <namespace> get pods`. 
-Get info on pods:
+## Get info on pods:
 * `kubectl -n <namespace> describe pod <pod name>`. `<pod name>` can be retrieved from `get pods` command.
