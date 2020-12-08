@@ -2,7 +2,7 @@
 * `kubectl -n <namespace> get pod,svc,deployments`
   * main command here is "get". svc = service
   * use **commas** to list k8s **objects (pod, svc etc)**.
-    * As compared to instances of the objects eg. pod-12312, pod-123123. For that use commas like "Delete multiple pods" below
+    * As compared to instances of the objects eg. `pod-sdf676sdf`, `pod-iuo758jkh`. For that use spaces like "Delete multiple pods" below
 
 # Pods
 ### List all pods:
