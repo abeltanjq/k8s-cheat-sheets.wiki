@@ -1,3 +1,8 @@
+# Some important notes first
+* This is just a compilation of my most commonly used kubectl commands.
+* Main source cheat sheet: https://kubernetes.io/docs/reference/kubectl/cheatsheet/
+* If NAMESPACE is not specified, the "default" namespace will be used.
+
 # List multiple k8s object at a time
 * `kubectl -n <namespace> get pod,svc,deployments`
   * main command here is "get". svc = service
@@ -34,6 +39,27 @@ The correct description is [Get a Shell to a Running Container](https://kubernet
 
 # Contexts
 Switching of context is required when you have different clusters in different regions.
+### Apply a new context
+* `kubectl config set-context <context name> --namespace=<namespace>`
 ### See all contexts
 * `kubectl config get-contexts`.
   * Notice "-n <namespace>" is **omitted**.
+### Switching of context
+* `kubectl config use-context <context name>`
+  * Only if there are multiple contexts stored in the config
+### See current context:
+* `kubectl config current-context`
+
+# For all k8s objects (Deployment, Services etc)
+### Create/update from yaml file
+* `kubectl -n <namespace> apply -f <file name>.yaml`
+  * you can have the file another directory and specify `/to/another/directory/<file name>.yaml`
+### Editing a deployment
+* `kubectl -n <namespace> edit deployement <deployment name>`
+### Delete / Destroy
+* `kubectl -n <namespace> delete -f <file name>.yaml
+### there are more variations of this in the (main cheat sheet)[https://kubernetes.io/docs/reference/kubectl/cheatsheet/].
+
+# Troubleshooting k8s cluster
+
+
