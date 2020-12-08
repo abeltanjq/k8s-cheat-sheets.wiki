@@ -18,7 +18,7 @@ The correct description is [Get a Shell to a Running Container](https://kubernet
 * `kubectl -n <namespace> delete pod1 pod2 pod3`
   * use spaces between pod names to list individual instance of a pod
 ### See Logs of a pod
-* `kubectl -n <namespace> logs <pod name>
+* `kubectl -n <namespace> logs <pod name>`
 
 # Secrets
 ### Value of a secret
