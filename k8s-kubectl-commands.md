@@ -58,8 +58,9 @@ Switching of context is required when you have different clusters in different r
 * `kubectl -n <namespace> edit deployement <deployment name>`
 ### Delete / Destroy
 * `kubectl -n <namespace> delete -f <file name>.yaml
-### there are more variations of this in the (main cheat sheet)[https://kubernetes.io/docs/reference/kubectl/cheatsheet/].
+### there are more variations of this in the [main cheat sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/).
 
 # Troubleshooting k8s cluster
-
-
+1. If a pod is failing, use the `logs <pod name>` or `describe pod <pod name>` to try to identify the reason for the failure
+2. Edit the deployment from the cluster to see if that fixes anything. See "Editing a deployment"
+   - If you go this route, you might have to manually delete the deployment and redeploy the working deployment changes so that k8s will apply it again.
