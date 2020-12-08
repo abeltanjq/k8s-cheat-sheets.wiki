@@ -10,6 +10,6 @@
 * `kubectl -n <namespace> describe pod <pod name>`.
   * `<pod name>` can be retrieved from `get pods` command.
 ### Run bash / "ssh" into the pod
+The correct description is [Get a Shell to a Running Container](https://kubernetes.io/docs/tasks/debug-application-cluster/get-shell-running-container/)
 * `kubectl -n <namespace> exec -it <pod name> -- /bin/bash`
   * **Note:** The double dash (--) separates the arguments you want to pass to the command from the kubectl arguments.
-  * See [Get a Shell to a Running Container](https://kubernetes.io/docs/tasks/debug-application-cluster/get-shell-running-container/)
