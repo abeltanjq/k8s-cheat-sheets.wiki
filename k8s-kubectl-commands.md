@@ -31,3 +31,9 @@ The correct description is [Get a Shell to a Running Container](https://kubernet
 * `kubectl -n <namespace> get secret <secret name> -o yaml > <secret file name>.yaml
 ### Import / apply secrets
 * `kubectl -n <namespace> apply -f <secret file name>.yaml
+
+# Contexts
+Switching of context is required when you have different clusters in different regions.
+### See all contexts
+* `kubectl config get-contexts`.
+  * Notice "-n <namespace>" is **omitted**.
